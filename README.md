@@ -5,7 +5,7 @@ actually solves a problem.
 
 Seven years building software across Central Africa. Currently Head of Development & IT
 at **McCann** Douala, running web and mobile delivery for the Douala, Abidjan and Dakar
-offices.
+offices — recent client work includes **Orange**, **Maviance** and **Media Balafon**.
 
 Currently in the Canadian permanent residence process — no employer sponsorship required.
 
