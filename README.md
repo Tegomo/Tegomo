@@ -29,7 +29,7 @@ rather than link to code.
 ### Stack
 
 **Frontend** TypeScript · React · Next.js · Astro · Vue
-**Backend** Node.js · NestJS · Express · Prisma · PostgreSQL · Redis · Java/Spring · PHP/Laravel
+**Backend** Node.js · NestJS · Express · Prisma · PostgreSQL · Redis · PHP/Laravel
 **Mobile** Flutter · Kotlin
 **AI & data** Python · RAG · vector search · n8n
 **Infra** Docker · Docker Swarm · Nginx · CI/CD · VPS
