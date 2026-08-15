@@ -1,0 +1,38 @@
+## Armand Tegomo
+
+Full-Stack Developer. I build web products end to end — and put AI in them when it
+actually solves a problem.
+
+Six years shipping software for telecoms, media groups and agencies across Central
+Africa: **Orange**, **McCann**, **Maviance**, **Media Balafon**.
+
+Currently in the Canadian permanent residence process — no employer sponsorship required.
+
+### What I've built
+
+- **Balafon Media Hub** — live radio & TV streaming platform with a video transcoding
+  pipeline, CDN delivery, subscriptions, and a published Flutter app on iOS and Android.
+  → [Case study](https://tegomo.github.io/en/projects/balafon)
+- **Menouh** — multi-tenant event management SaaS. NestJS + Next.js monorepo, ten modules,
+  Mobile Money payments.
+  → [Case study](https://tegomo.github.io/en/projects/menouh)
+- **Juresia** — conversational legal assistant over Cameroonian law. Python, RAG over a
+  real legal corpus with source citation.
+  → [Case study](https://tegomo.github.io/en/projects/juresia)
+- **Orange Cameroon** — offline-first touchscreen prize wheel for in-store activations.
+  → [Case study](https://tegomo.github.io/en/projects/orange)
+
+Most of this work lives in private client repositories, so the case studies tell the story
+rather than link to code.
+
+### Stack
+
+**Frontend** TypeScript · React · Next.js · Astro · Vue
+**Backend** Node.js · NestJS · Express · Prisma · PostgreSQL · Redis · Java/Spring · PHP/Laravel
+**Mobile** Flutter · Kotlin
+**AI & data** Python · RAG · vector search · n8n
+**Infra** Docker · Docker Swarm · Nginx · CI/CD · VPS
+
+### Reach me
+
+[Portfolio](https://tegomo.github.io) · [LinkedIn](https://www.linkedin.com/in/armand-tegomo-voukeng/) · tegomovarmand@gmail.com
