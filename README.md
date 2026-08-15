@@ -3,8 +3,9 @@
 Full-Stack Developer. I build web products end to end — and put AI in them when it
 actually solves a problem.
 
-Six years shipping software for telecoms, media groups and agencies across Central
-Africa: **Orange**, **McCann**, **Maviance**, **Media Balafon**.
+Seven years building software across Central Africa. Currently Head of Development & IT
+at **McCann** Douala, running web and mobile delivery for the Douala, Abidjan and Dakar
+offices.
 
 Currently in the Canadian permanent residence process — no employer sponsorship required.
 
