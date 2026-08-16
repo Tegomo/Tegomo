@@ -14,13 +14,14 @@ Currently in the Canadian permanent residence process — no employer sponsorshi
 - **Balafon Media Hub** — live radio & TV streaming platform with a video transcoding
   pipeline, CDN delivery, subscriptions, and a published Flutter app on iOS and Android.
   → [Case study](https://tegomo.github.io/en/projects/balafon)
-- **Menouh** — multi-tenant event management SaaS. NestJS + Next.js monorepo, ten modules,
-  Mobile Money payments.
+- **Menouh** — three-sided event management SaaS. NestJS + Next.js monorepo, thirteen
+  domain modules, server-side budget engine and vendor selection funnel.
   → [Case study](https://tegomo.github.io/en/projects/menouh)
 - **Juresia** — conversational legal assistant over Cameroonian law. Python, RAG over a
   real legal corpus with source citation.
   → [Case study](https://tegomo.github.io/en/projects/juresia)
-- **Orange Cameroon** — offline-first touchscreen prize wheel for in-store activations.
+- **Orange Cameroon** — event registration with server-generated QR invitation tickets and
+  door check-in, shipped on shared hosting with zero external dependencies.
   → [Case study](https://tegomo.github.io/en/projects/orange)
 
 Most of this work lives in private client repositories, so the case studies tell the story
