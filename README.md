@@ -7,7 +7,8 @@ Seven years building software across Central Africa. Currently Head of Developme
 at **McCann** Douala, running web and mobile delivery for the Douala, Abidjan and Dakar
 offices — recent client work includes **Orange**, **Maviance** and **Media Balafon**.
 
-Currently in the Canadian permanent residence process — no employer sponsorship required.
+Active Canadian Express Entry profile (French-language stream) and eligible for the
+Francophone Community Immigration Pilot.
 
 ### What I've built
 
